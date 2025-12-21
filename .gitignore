@@ -1,0 +1,19 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# build 결과물
+build/
+
+# ERD, 개인 파일
+exERD_MyMVC_*/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+
+
+
